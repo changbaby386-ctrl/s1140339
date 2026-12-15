@@ -13,7 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import tw.edu.pu.csim.s1140339.s1140339.ui.theme.S1140339Theme
 
-class MainActivity : ComponentActivity() {
+class MainActivity : ComponentActivity() {//0
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
